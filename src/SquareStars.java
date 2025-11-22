@@ -1,4 +1,4 @@
-import java.util.Scanner;
+5import java.util.Scanner;
 public class SquareStars {
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
